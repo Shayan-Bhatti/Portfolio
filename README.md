@@ -1,5 +1,8 @@
 # Portfolio
 
+UofT Course Compass:
+-> Source Code: https://github.com/Shayan-Bhatti/uoft-course-compass.git
+
 iOS App Made at Career Education Council and Apple Co-op (need a Mac to see UI):
 -> Source Code: https://github.com/Shayan-Bhatti/Peerly-SocialNetworkingForStudents.git
 
